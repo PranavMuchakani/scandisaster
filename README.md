@@ -51,6 +51,10 @@ The event message contains additional details, including scan type and stop reas
 - If you suspect a compromise, review **Windows Security → Virus & threat protection → Protection history** and consider running Microsoft Defender Offline.
 - For a severe or persistent compromise, consider backing up personal documents (not programs or scripts) and reinstalling Windows from official Microsoft installation media.
 
+## Incident report
+
+This repository also documents the suspicious OfradrSvc artifact investigated during development: [MALWARE-INCIDENT-REPORT.md](MALWARE-INCIDENT-REPORT.md). The report distinguishes observed indicators and cleanup steps from unverified behavior; it does not include the suspicious binary.
+
 ## Disclaimer
 
 Provided as-is for troubleshooting and learning. Review scripts before running them. No guarantee is made that these utilities detect or remove malware.
